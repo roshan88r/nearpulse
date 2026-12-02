@@ -1,0 +1,6 @@
+{
+  "name": "NearPulse — Nearby Essentials Finder",
+  "description": "Search nearby hospitals, blood banks, ATMs, and restaurants on an interactive map and filter results by distance, rating, and live availability status.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
